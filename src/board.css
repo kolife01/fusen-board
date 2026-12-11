@@ -152,39 +152,6 @@ button:focus-visible, #board:focus-visible, .note-text:focus-visible {
 .note-text::placeholder { color: #42503b; opacity: .75; }
 .note-text:focus-visible { outline: none; }
 .note:focus-within { outline: 2px solid #356753; outline-offset: 2px; }
-.note-delete {
-  display: none; position: absolute; right: 4px; top: 3px; height: 24px; width: 24px;
-  border: 0; border-radius: 4px; background: transparent; color: #40513e;
-}
-.note-delete:hover { background: #ffffff70; }
-.note.is-selected .note-delete { display: block; }
-.note-delete::before, .note-delete::after { content: ""; position: absolute; }
-.note-delete::before { width: 8px; height: 8px; left: 7px; top: 10px; border: 1.5px solid currentColor; border-top: 0; border-radius: 0 0 2px 2px; }
-.note-delete::after { width: 12px; height: 1.5px; top: 7px; left: 6px; background: currentColor; box-shadow: 0 -2px 0 -0.3px currentColor; }
-noscript { position: absolute; top: 4px; left: 8px; color: #922e29; background: white; }
-
-.note-color {
-  display: none; position: absolute; top: 3px; left: 4px; width: 24px; height: 24px;
-  border: 0; border-radius: 4px; background: transparent; color: #40513e;
-}
-.note.is-selected .note-color { display: block; }
-.note-color:hover, .note-color[aria-expanded="true"] { background: #ffffff70; }
-.note-color::before, .note-color::after {
-  content: ""; position: absolute; width: 8px; height: 10px; border: 1.5px solid currentColor; border-radius: 2px;
-}
-.note-color::before { top: 7px; left: 5px; transform: rotate(-20deg); }
-.note-color::after { top: 6px; left: 9px; background: var(--paper); }
-.note-palette {
-  display: flex; position: absolute; z-index: 1; top: 29px; left: 4px; gap: 1px; padding: 3px;
-  background: white; border: 1px solid var(--hairline); border-radius: 8px; box-shadow: 0 3px 8px #293c2d25;
-}
-.note-palette button {
-  display: grid; place-items: center; padding: 0; width: 27px; height: 27px; border-radius: 6px;
-  border: 1.5px solid transparent; background: transparent;
-}
-.note-palette button[aria-pressed="true"] { border-color: var(--ink); }
-.note-palette i { width: 16px; height: 16px; border-radius: 3px; background: var(--paper); }
-
 @media (max-width: 620px) {
   .app-bar { flex-basis: 56px; padding: 0 15px; gap: 12px; }
   .brand { gap: 8px; }
@@ -206,3 +173,5 @@ noscript { position: absolute; top: 4px; left: 8px; color: #922e29; background: 
 @media (max-height: 480px) {
   .paper-stack { display: none; }
 }
+
+#root { display: flex; flex-direction: column; height: 100%; }

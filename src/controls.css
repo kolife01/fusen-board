@@ -1,0 +1,22 @@
+#selection-tools, #line-status:not(:empty) {
+  pointer-events: auto; border: 1px solid #d9e1db; background: white; border-radius: 11px;
+  box-shadow: 0 2px 9px #203a2d12; padding: 5px 8px; font-size: 12px;
+}
+#selection-tools { display: flex; position: relative; align-items: center; gap: 6px; }
+.selection-label { color: var(--muted); padding: 0 6px; }
+.line-control, #selection-tools button { border: 1px solid transparent; background: #eef3ef; color: #255749; border-radius: 6px; padding: 6px 8px; white-space: nowrap; }
+#connect[aria-pressed=true] { background: #255749; color: white; }
+#selection-color { display: inline-flex; align-items: center; gap: 5px; }
+#selection-color i, #selection-palette i { width: 14px; height: 14px; background: var(--paper); border-radius: 2px; }
+#selection-tools #selection-delete { color: #994233; }
+#selection-palette { position: absolute; top: calc(100% + 5px); left: 50%; transform: translateX(-50%); display: flex; gap: 3px; border: 1px solid #d9e1db; border-radius: 8px; background: white; padding: 4px; }
+#selection-palette button { display: grid; place-items: center; min-width: 30px; min-height: 30px; background: transparent; }
+#selection-palette button[aria-pressed=true] { border-color: var(--ink); }
+#selection-palette i { width: 19px; height: 19px; }
+#line-status:empty { display: none; }
+.note-grip:focus-visible { outline: 2px dashed var(--accent); outline-offset: -3px; }
+@media (max-width: 510px) {
+  .tools { width: calc(100% - 12px); }
+  .tools .toolbar { max-width: 100%; gap: 4px; flex-wrap: wrap; justify-content: center; }
+  .tools .line-control { font-size: 12px; }
+}

@@ -1,0 +1,8 @@
+.connections-layer { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 0; }
+.connection-hit { stroke: transparent; stroke-width: 18px; pointer-events: stroke; cursor: pointer; }
+.connection-stroke { stroke: #687d73; stroke-width: 2.5px; stroke-linecap: round; pointer-events: none; }
+.connections-layer circle { fill: #526d60; stroke: #f9faf7; stroke-width: 1.5px; pointer-events: none; }
+.connections-layer g:hover .connection-stroke, .connections-layer .is-source .connection-stroke,
+.connections-layer .is-selected .connection-stroke { stroke: #1a6e50; stroke-width: 4px; }
+#canvas.is-connecting, #canvas.is-connecting .note, #canvas.is-connecting .note * { cursor: crosshair; }
+#canvas .note.is-connection-source { outline: 3px solid #39765d; outline-offset: 3px; }
