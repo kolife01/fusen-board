@@ -16,54 +16,8 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="./favicon.png">
-  <link rel="stylesheet" href="./style.css">
-  <script defer src="./app.js"></script>
+  <link rel="icon" href="%BASE_URL%favicon.png">
+  <script type="module" src="/src/main.tsx"></script>
 </head>
-<body>
-  <header class="app-bar">
-    <div class="brand">
-      <span class="brand-mark" aria-hidden="true"><i></i></span>
-      <h1 lang="en">Fusen Board</h1>
-    </div>
-    <span class="board-name">マイボード</span>
-    <div class="save-indicator" role="status"><span class="save-dot" aria-hidden="true"></span><span id="save-status">このブラウザに自動保存</span></div>
-  </header>
-
-  <main class="workspace" aria-label="付箋ボード">
-    <div id="board" tabindex="0" aria-label="付箋の配置エリア">
-      <div id="canvas"></div>
-    </div>
-
-    <div class="tools">
-      <div class="toolbar" role="group" aria-label="付箋の操作">
-        <button id="add" type="button" aria-pressed="false"><span class="plus" aria-hidden="true"></span>付箋を追加</button>
-        <div id="palette" role="group" aria-label="新しく貼る付箋の色">
-          <button type="button" data-color="yellow" aria-label="黄色" title="黄色" aria-pressed="true"><i></i></button>
-          <button type="button" data-color="pink" aria-label="ピンク" title="ピンク" aria-pressed="false"><i></i></button>
-          <button type="button" data-color="blue" aria-label="水色" title="水色" aria-pressed="false"><i></i></button>
-          <button type="button" data-color="green" aria-label="緑" title="緑" aria-pressed="false"><i></i></button>
-          <button type="button" data-color="purple" aria-label="紫" title="紫" aria-pressed="false"><i></i></button>
-        </div>
-      </div>
-      <div id="placement-hint" hidden><span>貼りたい場所をクリック</span><button id="cancel" type="button">キャンセル</button></div>
-    </div>
-
-    <div id="empty">
-      <div class="paper-stack" aria-hidden="true">
-        <div class="paper-back"></div>
-        <div class="paper-middle"><i></i><i></i><i></i></div>
-        <div class="paper-front"><div class="tape"></div><span class="sketch-row"><i></i><b></b></span><span class="sketch-row"><i></i><b></b></span><span class="sketch-row"><i></i><b></b></span></div>
-      </div>
-      <h2>最初の付箋を貼ろう</h2>
-      <p>「付箋を追加」を押して、<br class="mobile-break">ボードの好きな場所をクリック。</p>
-    </div>
-
-    <div class="board-footer">
-      <span class="counter"><i class="count-mark" aria-hidden="true"></i><span id="count">付箋 0枚</span></span>
-      <span class="edit-tip">本文をクリックして編集<span aria-hidden="true"> · </span>上端をドラッグして移動</span>
-    </div>
-    <noscript>付箋を使うには、ブラウザのJavaScriptを有効にしてください。</noscript>
-  </main>
-</body>
+<body><div id="root"></div><noscript>JavaScriptを有効にしてください。</noscript></body>
 </html>
